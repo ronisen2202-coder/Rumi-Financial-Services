@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Contact</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="calculator.html">Calculator</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+<h2 style="text-align:center;">Apply / Contact</h2>
+
+<div class="card">
+
+<form onsubmit="saveLead(event)">
+
+<input id="name" placeholder="Name" required>
+
+<input id="phone" placeholder="Phone" required>
+
+<input id="email" placeholder="Email">
+
+<select id="service">
+
+<option>Personal Loan</option>
+<option>Business Loan</option>
+<option>Insurance</option>
+
+</select>
+
+<textarea id="message" placeholder="Message"></textarea>
+
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+<script src="js/leads.js"></script>
+
+</body>
+</html>

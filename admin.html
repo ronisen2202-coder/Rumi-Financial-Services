@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<h2 style="text-align:center;">Admin CRM Dashboard</h2>
+
+<div class="card">
+
+<h3>Add Service</h3>
+
+<input id="serviceTitle" placeholder="Service Title">
+
+<textarea id="serviceDesc" placeholder="Description"></textarea>
+
+<button onclick="addService()">Add Service</button>
+
+</div>
+
+<h3 style="text-align:center;">Services</h3>
+
+<div id="servicesList"></div>
+
+<h3 style="text-align:center;">Customer Leads</h3>
+
+<div id="leadsList"></div>
+
+<script src="js/crm.js"></script>
+
+</body>
+</html>
